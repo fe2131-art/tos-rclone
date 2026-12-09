@@ -1,0 +1,137 @@
+# ============================================================
+# Multilingual file for the Rclone TOS 7 Docker application.
+# File name MUST be: rclone.lang
+# 26 languages per guide 8.5.1. Sections not translated are filled
+# with the English text (allowed by guide 9.2 / 8.5.3).
+# __PUBLISHER__ is replaced by tos_pipeline.py at build time.
+# ============================================================
+
+[zh-cn]
+name = "Rclone"
+auth = "__PUBLISHER__"
+descript = "Rclone 是在您的 TerraMaster NAS 单个容器中运行的文件同步工具，可将文件和目录同步到 Google Drive、S3、Dropbox 等云存储服务，通过其远程控制（rc）API 进行控制；它没有网页界面。基于官方 rclone/rclone Docker Hub 容器镜像打包（MIT）。配置（包括云存储凭据）保存在应用数据文件夹中，无需外部数据库；该文件夹中的本地目录可用作本地远程。首次启动时会生成随机密码并保存为应用数据文件夹中的 .password；请以用户 admin 和该密码进行认证，并妥善保管该文件——它不是无认证运行。FUSE 挂载不可用。API 为未加密的 HTTP 且会处理云凭据，请仅在可信局域网中使用，切勿暴露到互联网。首次下载约 35 MB。"
+
+[zh-hk]
+name = "Rclone"
+auth = "__PUBLISHER__"
+descript = "Rclone 是在您的 TerraMaster NAS 單個容器中運行的檔案同步工具，可將檔案和目錄同步到 Google Drive、S3、Dropbox 等雲端儲存服務，透過其遠端控制（rc）API 進行控制；它沒有網頁介面。基於官方 rclone/rclone Docker Hub 容器映像打包（MIT）。設定（包括雲端儲存憑證）保存在應用程式資料夾中，無需外部資料庫；該資料夾中的本地目錄可用作本地遠端。首次啟動時會產生隨機密碼並儲存為應用程式資料夾中的 .password；請以使用者 admin 和該密碼進行認證，並妥善保管該檔案——它不是無認證運行。FUSE 掛載不可用。API 為未加密的 HTTP 且會處理雲端憑證，請僅在可信區域網路中使用，切勿暴露到網際網路。首次下載約 35 MB。"
+
+[en-us]
+name = "Rclone"
+auth = "__PUBLISHER__"
+descript = "Rclone is a file synchronization tool in a single container on your TerraMaster NAS: it syncs files and directories to and from cloud storage services such as Google Drive, S3 and Dropbox, controlled through its remote-control (rc) API; there is no web interface. Packaged from the official rclone/rclone Docker Hub container image (MIT). Configuration, including cloud credentials, is stored in the app data folder; no external database is needed, and a local folder there can be used as a local remote. On first start a random password is generated and saved as .password in the app data folder; authenticate as user admin with that password and keep the file private - it does not run unauthenticated. FUSE mounting is not available. The API is unencrypted HTTP and handles cloud credentials, so use it only on a trusted LAN and never expose it to the internet. First download about 35 MB."
+
+[ko-kr]
+name = "Rclone"
+auth = "__PUBLISHER__"
+descript = "Rclone은 TerraMaster NAS의 단일 컨테이너에서 실행되는 파일 동기화 도구로, Google Drive, S3, Dropbox 같은 클라우드 스토리지 서비스와 파일 및 디렉터리를 동기화하며 원격 제어(rc) API로 제어하며 웹 인터페이스는 없습니다. 공식 rclone/rclone Docker Hub 컨테이너 이미지로 패키징되었습니다(MIT). 클라우드 자격 증명을 포함한 설정은 앱 데이터 폴더에 저장되며 외부 데이터베이스가 필요 없고, 그 폴더의 로컬 디렉터리를 로컬 리모트로 사용할 수 있습니다. 첫 시작 시 무작위 비밀번호가 생성되어 앱 데이터 폴더의 .password에 저장됩니다. 사용자 admin과 그 비밀번호로 인증하고 파일을 비공개로 유지하세요. 인증 없이 실행되지 않습니다. FUSE 마운트는 사용할 수 없습니다. API는 암호화되지 않은 HTTP이며 클라우드 자격 증명을 다루므로 신뢰할 수 있는 LAN에서만 사용하고 인터넷에 노출하지 마세요. 첫 다운로드는 약 35 MB입니다."
+
+[ja-jp]
+name = "Rclone"
+auth = "__PUBLISHER__"
+descript = "Rclone は TerraMaster NAS 上の単一コンテナで動くファイル同期ツールで、Google Drive、S3、Dropbox などのクラウドストレージとファイルやディレクトリを同期し、リモートコントロール（rc）API で制御します。Web インターフェースはありません。公式 rclone/rclone Docker Hub コンテナイメージからパッケージングされています（MIT）。クラウド認証情報を含む設定はアプリデータフォルダに保存され、外部データベースは不要で、同フォルダ内のローカルフォルダをローカルリモートとして使えます。初回起動時にランダムパスワードが生成され、アプリデータフォルダの .password に保存されます。ユーザー admin とそのパスワードで認証し、ファイルは非公開に保ってください。無認証では動作しません。FUSE マウントは使えません。API は平文 HTTP でクラウド認証情報を扱うため、信頼できる LAN のみで使い、インターネットに公開しないでください。初回ダウンロードは約 35 MB です。"
+
+[de-de]
+name = "Rclone"
+auth = "__PUBLISHER__"
+descript = "Rclone ist ein Dateisynchronisierungswerkzeug in einem einzigen Container auf Ihrem TerraMaster NAS: Es synchronisiert Dateien und Verzeichnisse mit Cloud-Speicherdiensten wie Google Drive, S3 und Dropbox und wird über seine Remote-Control-(rc-)API gesteuert; es gibt keine Weboberfläche. Gepackt aus dem offiziellen rclone/rclone Docker-Hub-Container-Image (MIT). Die Konfiguration einschließlich Cloud-Zugangsdaten wird im App-Datenordner gespeichert; keine externe Datenbank ist nötig, und ein lokaler Ordner dort kann als lokales Remote dienen. Beim ersten Start wird ein zufälliges Passwort erzeugt und als .password im App-Datenordner gespeichert; authentifizieren Sie sich als Benutzer admin mit diesem Passwort und halten Sie die Datei privat - es läuft nicht ohne Authentifizierung. FUSE-Mounten ist nicht verfügbar. Die API ist unverschlüsseltes HTTP und verarbeitet Cloud-Zugangsdaten, verwenden Sie sie daher nur in einem vertrauenswürdigen LAN und setzen Sie sie niemals dem Internet aus. Erster Download etwa 35 MB."
+
+[fr-fr]
+name = "Rclone"
+auth = "__PUBLISHER__"
+descript = "Rclone est un outil de synchronisation de fichiers dans un seul conteneur sur votre NAS TerraMaster : il synchronise fichiers et répertoires avec des services de stockage cloud tels que Google Drive, S3 et Dropbox, contrôlé via son API de contrôle à distance (rc) ; il n'y a pas d'interface web. Empaqueté à partir de l'image de conteneur officielle rclone/rclone de Docker Hub (MIT). La configuration, y compris les identifiants cloud, est stockée dans le dossier de données de l'application ; aucune base de données externe n'est requise, et un dossier local peut servir de remote local. Au premier démarrage, un mot de passe aléatoire est généré et enregistré sous .password dans le dossier de données ; authentifiez-vous en tant qu'utilisateur admin avec ce mot de passe et gardez le fichier privé - il ne fonctionne pas sans authentification. Le montage FUSE n'est pas disponible. L'API est en HTTP non chiffré et manipule des identifiants cloud : utilisez-la uniquement sur un LAN de confiance et ne l'exposez jamais à Internet. Premier téléchargement environ 35 Mo."
+
+[it-it]
+name = "Rclone"
+auth = "__PUBLISHER__"
+descript = "Rclone è uno strumento di sincronizzazione file in un singolo container sul tuo NAS TerraMaster: sincronizza file e directory con servizi di archiviazione cloud come Google Drive, S3 e Dropbox, controllato tramite la sua API di controllo remoto (rc); non c'è un'interfaccia web. Impacchettato dall'immagine container ufficiale rclone/rclone di Docker Hub (MIT). La configurazione, incluse le credenziali cloud, è salvata nella cartella dati dell'app; non serve alcun database esterno e una cartella locale può fungere da remote locale. Al primo avvio viene generata una password casuale e salvata come .password nella cartella dati; autenticati come utente admin con quella password e mantieni il file privato: non funziona senza autenticazione. Il montaggio FUSE non è disponibile. L'API è HTTP non cifrato e gestisce credenziali cloud, quindi usala solo su una LAN fidata e non esporla mai a Internet. Primo download circa 35 MB."
+
+[es-es]
+name = "Rclone"
+auth = "__PUBLISHER__"
+descript = "Rclone es una herramienta de sincronización de archivos en un único contenedor en tu NAS TerraMaster: sincroniza archivos y directorios con servicios de almacenamiento en la nube como Google Drive, S3 y Dropbox, controlado mediante su API de control remoto (rc); no hay interfaz web. Empaquetado desde la imagen de contenedor oficial rclone/rclone de Docker Hub (MIT). La configuración, incluidas las credenciales en la nube, se guarda en la carpeta de datos de la aplicación; no se necesita ninguna base de datos externa y una carpeta local puede usarse como remoto local. En el primer arranque se genera una contraseña aleatoria y se guarda como .password en la carpeta de datos; autentícate como usuario admin con esa contraseña y mantén el archivo privado: no funciona sin autenticación. El montaje FUSE no está disponible. La API es HTTP sin cifrar y maneja credenciales en la nube, así que úsala solo en una LAN de confianza y nunca la expongas a Internet. Primera descarga de unos 35 MB."
+
+[hu-hu]
+name = "Rclone"
+auth = "__PUBLISHER__"
+descript = "A Rclone fájlszinkronizáló eszköz egyetlen konténerben a TerraMaster NAS-án: fájlokat és könyvtárakat szinkronizál olyan felhőtárhely-szolgáltatásokkal, mint a Google Drive, az S3 és a Dropbox, távirányító (rc) API-ján keresztül vezérelhető; nincs webes felület. A hivatalos rclone/rclone Docker Hub konténerképből csomagolva (MIT). A konfiguráció, beleértve a felhő hitelesítő adatait, az alkalmazás adatmappájában tárolódik; nincs szükség külső adatbázisra, és egy helyi mappa helyi távoli egységként használható. Első indításkor véletlenszerű jelszó generálódik, és .password néven mentődik az adatmappába; hitelesítse magát admin felhasználóként ezzel a jelszóval, és tartsa a fájlt bizalmasan - nem hitelesítés nélkül fut. A FUSE csatolás nem érhető el. Az API titkosítatlan HTTP, és felhő hitelesítő adatokat kezel, ezért csak megbízható LAN-on használja, és soha ne tegye ki az internetre. Első letöltés körülbelül 35 MB."
+
+[pl-pl]
+name = "Rclone"
+auth = "__PUBLISHER__"
+descript = "Rclone to narzędzie do synchronizacji plików w jednym kontenerze na Twoim NAS TerraMaster: synchronizuje pliki i katalogi z usługami pamięci w chmurze, takimi jak Google Drive, S3 i Dropbox, sterowane przez swoje API zdalnego sterowania (rc); nie ma interfejsu webowego. Spakowane z oficjalnego obrazu kontenera rclone/rclone z Docker Hub (MIT). Konfiguracja, w tym dane uwierzytelniające do chmury, jest przechowywana w folderze danych aplikacji; nie jest potrzebna zewnętrzna baza danych, a lokalny folder może służyć jako lokalny zdalny zasób. Przy pierwszym uruchomieniu generowane jest losowe hasło i zapisywane jako .password w folderze danych; uwierzytelnij się jako użytkownik admin tym hasłem i zachowaj plik w tajemnicy - nie działa bez uwierzytelniania. Montowanie FUSE nie jest dostępne. API to niezaszyfrowany HTTP i obsługuje dane uwierzytelniające do chmury, więc używaj go tylko w zaufanej sieci LAN i nigdy nie wystawiaj na internet. Pierwsze pobranie około 35 MB."
+
+[tr-tr]
+name = "Rclone"
+auth = "__PUBLISHER__"
+descript = "Rclone, TerraMaster NAS'ınızda tek bir kapsayıcıda çalışan bir dosya eşitleme aracıdır: Google Drive, S3 ve Dropbox gibi bulut depolama hizmetleriyle dosya ve dizinleri eşitler ve uzaktan kontrol (rc) API'si ile kontrol edilir; web arayüzü yoktur. Resmi rclone/rclone Docker Hub kapsayıcı görüntüsünden paketlenmiştir (MIT). Bulut kimlik bilgileri dahil yapılandırma, uygulama veri klasöründe saklanır; harici veritabanı gerekmez ve oradaki yerel bir klasör yerel uzak birim olarak kullanılabilir. İlk başlatmada rastgele bir parola oluşturulur ve veri klasöründe .password olarak kaydedilir; admin kullanıcısı ve bu parolayla kimlik doğrulayın ve dosyayı gizli tutun - kimlik doğrulamasız çalışmaz. FUSE bağlama kullanılamaz. API şifrelenmemiş HTTP'dir ve bulut kimlik bilgilerini işler, bu yüzden yalnızca güvenilir bir LAN'da kullanın ve asla internete açmayın. İlk indirme yaklaşık 35 MB."
+
+[ru-ru]
+name = "Rclone"
+auth = "__PUBLISHER__"
+descript = "Rclone — инструмент синхронизации файлов в одном контейнере на вашем NAS TerraMaster: он синхронизирует файлы и каталоги с облачными хранилищами, такими как Google Drive, S3 и Dropbox, управляется через его API удалённого управления (rc); веб-интерфейса нет. Упаковано из официального образа контейнера rclone/rclone с Docker Hub (MIT). Конфигурация, включая облачные учётные данные, хранится в папке данных приложения; внешняя база данных не нужна, а локальную папку можно использовать как локальный удалённый ресурс. При первом запуске генерируется случайный пароль и сохраняется как .password в папке данных; аутентифицируйтесь как пользователь admin с этим паролем и храните файл в тайне — без аутентификации он не работает. Монтирование FUSE недоступно. API — незашифрованный HTTP и обрабатывает облачные учётные данные, поэтому используйте его только в доверенной LAN и никогда не открывайте в интернет. Первая загрузка около 35 МБ."
+
+[pt-pt]
+name = "Rclone"
+auth = "__PUBLISHER__"
+descript = "O Rclone é uma ferramenta de sincronização de ficheiros num único contentor no seu NAS TerraMaster: sincroniza ficheiros e diretórios com serviços de armazenamento na nuvem como Google Drive, S3 e Dropbox, controlado através da sua API de controlo remoto (rc); não há interface web. Empacotado a partir da imagem de contentor oficial rclone/rclone do Docker Hub (MIT). A configuração, incluindo credenciais da nuvem, é guardada na pasta de dados da aplicação; não é necessária nenhuma base de dados externa e uma pasta local pode ser usada como remoto local. No primeiro arranque é gerada uma palavra-passe aleatória e guardada como .password na pasta de dados; autentique-se como utilizador admin com essa palavra-passe e mantenha o ficheiro privado - não funciona sem autenticação. A montagem FUSE não está disponível. A API é HTTP não cifrado e trata credenciais da nuvem, por isso use-a apenas numa LAN de confiança e nunca a exponha à internet. Primeiro descarregamento cerca de 35 MB."
+
+[cs-cz]
+name = "Rclone"
+auth = "__PUBLISHER__"
+descript = "Rclone je nástroj pro synchronizaci souborů v jediném kontejneru na vašem NAS TerraMaster: synchronizuje soubory a adresáře s cloudovými úložišti, jako jsou Google Drive, S3 a Dropbox, ovládá se přes své API dálkového ovládání (rc); webové rozhraní nemá. Zabalen z oficiálního obrazu kontejneru rclone/rclone z Docker Hub (MIT). Konfigurace včetně cloudových přihlašovacích údajů je uložena ve složce dat aplikace; není potřeba externí databáze a místní složku lze použít jako místní vzdálený zdroj. Při prvním spuštění se vygeneruje náhodné heslo a uloží se jako .password ve složce dat; ověřte se jako uživatel admin tímto heslem a soubor udržujte v soukromí - neběží bez ověření. Připojení FUSE není k dispozici. API je nešifrované HTTP a pracuje s cloudovými přihlašovacími údaji, proto jej používejte pouze v důvěryhodné síti LAN a nikdy jej nevystavujte internetu. První stažení asi 35 MB."
+
+[da-dk]
+name = "Rclone"
+auth = "__PUBLISHER__"
+descript = "Rclone er et filsynkroniseringsværktøj i én container på din TerraMaster NAS: det synkroniserer filer og mapper med cloud-lagertjenester som Google Drive, S3 og Dropbox, styret via dets fjernbetjenings-(rc-)API; der er ingen webgrænseflade. Pakket fra det officielle rclone/rclone Docker Hub-containerimage (MIT). Konfigurationen, inklusive cloud-legitimationsoplysninger, gemmes i appens datamappe; der er ikke brug for en ekstern database, og en lokal mappe kan bruges som lokal remote. Ved første start genereres en tilfældig adgangskode og gemmes som .password i datamappen; godkend dig som bruger admin med den adgangskode og hold filen privat - den kører ikke uden godkendelse. FUSE-montering er ikke tilgængelig. API'et er ukrypteret HTTP og håndterer cloud-legitimationsoplysninger, så brug den kun på et betroet LAN og eksponer den aldrig for internettet. Første download cirka 35 MB."
+
+[nl-nl]
+name = "Rclone"
+auth = "__PUBLISHER__"
+descript = "Rclone is een bestandssynchronisatietool in één container op uw TerraMaster NAS: het synchroniseert bestanden en mappen met cloudopslagdiensten zoals Google Drive, S3 en Dropbox, bestuurd via zijn remote-control-(rc-)API; er is geen webinterface. Verpakt vanuit de officiële rclone/rclone Docker Hub-containerimage (MIT). De configuratie, inclusief cloudinloggegevens, wordt opgeslagen in de app-datamap; er is geen externe database nodig en een lokale map kan als lokale remote worden gebruikt. Bij de eerste start wordt een willekeurig wachtwoord gegenereerd en opgeslagen als .password in de datamap; authenticeer als gebruiker admin met dat wachtwoord en houd het bestand privé - het draait niet zonder authenticatie. FUSE-mounten is niet beschikbaar. De API is onversleutelde HTTP en verwerkt cloudinloggegevens, gebruik deze dus alleen op een vertrouwd LAN en stel deze nooit bloot aan internet. Eerste download ongeveer 35 MB."
+
+[nb-no]
+name = "Rclone"
+auth = "__PUBLISHER__"
+descript = "Rclone er et filsynkroniseringsverktøy i én container på din TerraMaster NAS: det synkroniserer filer og kataloger med skylagringstjenester som Google Drive, S3 og Dropbox, styrt via dets fjernkontroll-(rc-)API; det er ikke noe webgrensesnitt. Pakket fra det offisielle rclone/rclone Docker Hub-containerbildet (MIT). Konfigurasjonen, inkludert sky-legitimasjon, lagres i appens datamappe; ingen ekstern database er nødvendig, og en lokal mappe kan brukes som lokal remote. Ved første oppstart genereres et tilfeldig passord og lagres som .password i datamappen; autentiser som bruker admin med det passordet og hold filen privat - den kjører ikke uten autentisering. FUSE-montering er ikke tilgjengelig. API-et er ukryptert HTTP og håndterer sky-legitimasjon, så bruk det bare på et pålitelig LAN og eksponer det aldri for internett. Første nedlasting cirka 35 MB."
+
+[sv-se]
+name = "Rclone"
+auth = "__PUBLISHER__"
+descript = "Rclone är ett filsynkroniseringsverktyg i en enda container på din TerraMaster NAS: det synkroniserar filer och kataloger med molnlagringstjänster som Google Drive, S3 och Dropbox, styrs via dess fjärrkontroll-(rc-)API; det finns inget webbgränssnitt. Paketerat från den officiella rclone/rclone Docker Hub-containerbilden (MIT). Konfigurationen, inklusive molnuppgifter, lagras i appens datamapp; ingen extern databas behövs och en lokal mapp kan användas som lokal remote. Vid första start genereras ett slumpmässigt lösenord och sparas som .password i datamappen; autentisera som användaren admin med det lösenordet och håll filen privat - den körs inte utan autentisering. FUSE-montering är inte tillgänglig. API:et är okrypterad HTTP och hanterar molnuppgifter, så använd det endast på ett betrott LAN och exponera det aldrig för internet. Första nedladdning cirka 35 MB."
+
+[el-gr]
+name = "Rclone"
+auth = "__PUBLISHER__"
+descript = "Το Rclone είναι ένα εργαλείο συγχρονισμού αρχείων σε ένα μόνο κοντέινερ στο NAS TerraMaster σας: συγχρονίζει αρχεία και καταλόγους με υπηρεσίες αποθήκευσης cloud όπως Google Drive, S3 και Dropbox, ελέγχεται μέσω του API τηλεχειρισμού (rc) του· δεν υπάρχει διεπαφή web. Συσκευασμένο από την επίσημη εικόνα κοντέινερ rclone/rclone του Docker Hub (MIT). Η διαμόρφωση, συμπεριλαμβανομένων των διαπιστευτηρίων cloud, αποθηκεύεται στον φάκελο δεδομένων της εφαρμογής· δεν χρειάζεται εξωτερική βάση δεδομένων και ένας τοπικός φάκελος μπορεί να χρησιμοποιηθεί ως τοπικό remote. Στην πρώτη εκκίνηση δημιουργείται τυχαίος κωδικός πρόσβασης και αποθηκεύεται ως .password στον φάκελο δεδομένων· επαληθευτείτε ως χρήστης admin με αυτόν τον κωδικό και κρατήστε το αρχείο ιδιωτικό - δεν λειτουργεί χωρίς έλεγχο ταυτότητας. Η προσάρτηση FUSE δεν είναι διαθέσιμη. Το API είναι μη κρυπτογραφημένο HTTP και χειρίζεται διαπιστευτήρια cloud, επομένως χρησιμοποιήστε την μόνο σε αξιόπιστο LAN και μην την εκθέτετε ποτέ στο διαδίκτυο. Πρώτη λήψη περίπου 35 MB."
+
+[ro-ro]
+name = "Rclone"
+auth = "__PUBLISHER__"
+descript = "Rclone este un instrument de sincronizare a fișierelor într-un singur container pe NAS-ul TerraMaster: sincronizează fișiere și directoare cu servicii de stocare în cloud precum Google Drive, S3 și Dropbox, controlat prin API-ul său de control de la distanță (rc); nu există interfață web. Ambalat din imaginea oficială de container rclone/rclone de pe Docker Hub (MIT). Configurația, inclusiv acreditările cloud, este stocată în folderul de date al aplicației; nu este necesară o bază de date externă, iar un folder local poate fi folosit ca remote local. La prima pornire se generează o parolă aleatorie și se salvează ca .password în folderul de date; autentificați-vă ca utilizator admin cu acea parolă și păstrați fișierul privat - nu funcționează fără autentificare. Montarea FUSE nu este disponibilă. API-ul este HTTP necriptat și gestionează acreditări cloud, așa că folosiți-o doar într-un LAN de încredere și nu o expuneți niciodată la internet. Prima descărcare aproximativ 35 MB."
+
+[th-th]
+name = "Rclone"
+auth = "__PUBLISHER__"
+descript = "Rclone เป็นเครื่องมือซิงค์ไฟล์ในคอนเทนเนอร์เดียวบน TerraMaster NAS ของคุณ: ซิงค์ไฟล์และไดเรกทอรีกับบริการพื้นที่จัดเก็บข้อมูลบนคลาวด์ เช่น Google Drive, S3 และ Dropbox ควบคุมผ่าน API รีโมตคอนโทรล (rc) ไม่มีอินเทอร์เฟซเว็บ แพ็กเกจจากอิมเมจคอนเทนเนอร์ทางการ rclone/rclone บน Docker Hub (MIT) การกำหนดค่ารวมถึงข้อมูลรับรองคลาวด์จะถูกเก็บไว้ในโฟลเดอร์ข้อมูลแอป ไม่ต้องใช้ฐานข้อมูลภายนอก และโฟลเดอร์ท้องถิ่นสามารถใช้เป็นรีโมตท้องถิ่นได้ ในการเริ่มครั้งแรก รหัสผ่านแบบสุ่มจะถูกสร้างและบันทึกเป็น .password ในโฟลเดอร์ข้อมูล รับรองความถูกต้องในฐานะผู้ใช้ admin ด้วยรหัสผ่านนั้นและเก็บไฟล์ไว้เป็นส่วนตัว ไม่ได้ทำงานโดยไม่มีการรับรองความถูกต้อง การเมานต์ FUSE ไม่พร้อมใช้งาน API เป็น HTTP ที่ไม่เข้ารหัสและจัดการข้อมูลรับรองคลาวด์ ดังนั้นใช้เฉพาะใน LAN ที่เชื่อถือได้เท่านั้น และอย่าเปิดเผยสู่อินเทอร์เน็ต ดาวน์โหลดครั้งแรกประมาณ 35 MB"
+
+[vi-vn]
+name = "Rclone"
+auth = "__PUBLISHER__"
+descript = "Rclone là công cụ đồng bộ tệp trong một vùng chứa duy nhất trên NAS TerraMaster của bạn: nó đồng bộ tệp và thư mục với các dịch vụ lưu trữ đám mây như Google Drive, S3 và Dropbox, được điều khiển qua API điều khiển từ xa (rc); không có giao diện web. Được đóng gói từ hình ảnh vùng chứa chính thức rclone/rclone trên Docker Hub (MIT). Cấu hình, bao gồm thông tin xác thực đám mây, được lưu trong thư mục dữ liệu ứng dụng; không cần cơ sở dữ liệu bên ngoài và thư mục cục bộ có thể dùng làm remote cục bộ. Khi khởi động lần đầu, mật khẩu ngẫu nhiên được tạo và lưu thành .password trong thư mục dữ liệu; xác thực với tư cách người dùng admin bằng mật khẩu đó và giữ tệp riêng tư - nó không chạy mà không xác thực. Gắn kết FUSE không khả dụng. API là HTTP không mã hóa và xử lý thông tin xác thực đám mây, vì vậy chỉ sử dụng trên LAN tin cậy và không bao giờ để lộ ra internet. Tải xuống lần đầu khoảng 35 MB."
+
+[id-id]
+name = "Rclone"
+auth = "__PUBLISHER__"
+descript = "Rclone adalah alat sinkronisasi file dalam satu kontainer di NAS TerraMaster Anda: alat ini menyinkronkan file dan direktori dengan layanan penyimpanan cloud seperti Google Drive, S3, dan Dropbox, dikendalikan melalui API kendali jarak jauh (rc); tidak ada antarmuka web. Dikemas dari image kontainer resmi rclone/rclone di Docker Hub (MIT). Konfigurasi, termasuk kredensial cloud, disimpan di folder data aplikasi; tidak diperlukan database eksternal, dan folder lokal dapat digunakan sebagai remote lokal. Pada awal pertama, kata sandi acak dibuat dan disimpan sebagai .password di folder data; autentikasi sebagai pengguna admin dengan kata sandi itu dan jaga file tetap pribadi - alat ini tidak berjalan tanpa autentikasi. Pemasangan FUSE tidak tersedia. API adalah HTTP tanpa enkripsi dan menangani kredensial cloud, jadi gunakan hanya di LAN tepercaya dan jangan pernah mengeksposnya ke internet. Unduhan pertama sekitar 35 MB."
+
+[ar-sa]
+name = "Rclone"
+auth = "__PUBLISHER__"
+descript = "Rclone أداة لمزامنة الملفات في حاوية واحدة على جهاز TerraMaster NAS: تزامن الملفات والمجلدات مع خدمات التخزين السحابي مثل Google Drive وS3 وDropbox، يُتحكم فيه عبر واجهة برمجة التحكم عن بُعد (rc)؛ لا توجد واجهة ويب. مُعبأة من صورة الحاوية الرسمية rclone/rclone على Docker Hub (MIT). يُحفظ الإعداد، بما في ذلك بيانات اعتماد السحابة، في مجلد بيانات التطبيق؛ لا حاجة لقاعدة بيانات خارجية، ويمكن استخدام مجلد محلي كوحدة تخزين محلية بعيدة. عند أول تشغيل تُنشأ كلمة مرور عشوائية وتُحفظ باسم .password في مجلد البيانات؛ صادق كمستخدم admin بتلك الكلمة وحافظ على خصوصية الملف - لا يعمل دون مصادقة. تركيب FUSE غير متاح. واجهة البرمجة HTTP غير مشفرة وتتعامل مع بيانات اعتماد السحابة، لذا استخدمها فقط على شبكة محلية موثوقة ولا تعرضها أبدًا للإنترنت. التنزيل الأول حوالي 35 ميغابايت."
+
+[he-il]
+name = "Rclone"
+auth = "__PUBLISHER__"
+descript = "Rclone הוא כלי לסנכרון קבצים במכולה אחת ב-NAS TerraMaster שלך: הוא מסנכרן קבצים ותיקיות עם שירותי אחסון בענן כגון Google Drive, S3 ו-Dropbox, נשלט דרך API השלט-רחוק (rc) שלו; אין ממשק אינטרנט. נארז מתמונת המכולה הרשמית rclone/rclone ב-Docker Hub (MIT). התצורה, כולל אישורי הענן, נשמרת בתיקיית נתוני האפליקציה; אין צורך במסד נתונים חיצוני, ותיקייה מקומית יכולה לשמש כ-remote מקומי. בהפעלה הראשונה נוצרת סיסמה אקראית ונשמרת כ-.password בתיקיית הנתונים; אמת כמשתמש admin עם אותה סיסמה ושמור על קובץ פרטי - הוא אינו פועל ללא אימות. הרכבת FUSE אינה זמינה. ה-API הוא HTTP לא מוצפן ומטפל באישורי ענן, לכן השתמש בו רק ב-LAN מהימן ולעולם אל תחשוף אותו לאינטרנט. הורדה ראשונה כ-35 MB."

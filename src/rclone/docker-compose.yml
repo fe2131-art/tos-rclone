@@ -1,0 +1,92 @@
+version: "3.8"
+
+services:
+  __APP_ID__:
+    # Official Rclone image (rclone/rclone on Docker
+    # Hub, the image the upstream README badges and
+    # the project's own Dockerfile builds),
+    # version-pinned to 1.76.0 for amd64 and arm64
+    # (verified from the registry index), not latest.
+    # Rclone syncs files and directories to and from
+    # cloud storage providers; this package runs its
+    # remote-control daemon (rcd) in one container.
+    # No external database is needed. There is no
+    # web interface: since v1.74 the bundled Web GUI
+    # (rclone gui) needs a second, separate port for
+    # its RC API that the browser connects to
+    # directly, which a single published TOS port
+    # cannot provide, and the old same-port
+    # --rc-web-gui flag was removed (verified live:
+    # it fails with "superseded by the rclone gui
+    # command"). This package therefore runs the
+    # authenticated rc API alone, controlled by
+    # rclone rc or other rc API clients.
+    image: rclone/rclone:1.76.0
+    container_name: __APP_ID__
+    restart: unless-stopped
+    volumes:
+      # The TOS data folder holds config/ (rclone.conf
+      # with the remote definitions and their cloud
+      # credentials, the generated .password file and
+      # the Web GUI asset cache) and data/ (a local
+      # folder exposed inside the container as /data,
+      # usable as a local remote). An empty folder is
+      # safe: the entrypoint wrapper below creates
+      # both subfolders and the password on first
+      # start, and rclone creates rclone.conf when the
+      # first remote is configured (verified live).
+      # Back the config folder up with the rest of
+      # the NAS data and keep it private: it holds
+      # cloud credentials.
+      - /Volume1/DockerAppData/__APP_ID__/data/config:/config
+      - /Volume1/DockerAppData/__APP_ID__/data/data:/data
+    # Remote-control API port only (5572
+    # inside the container, rclone's default rc
+    # port). FUSE mounting is not available in this
+    # container (no device access is granted), so
+    # remotes are used through rc API sync
+    # operations, not as mounted filesystems.
+    ports:
+      - "18191:5572"
+    environment:
+      - TZ=${TZ:-Asia/Shanghai}
+    # The rc daemon must never run unauthenticated
+    # (--rc-no-auth is NOT used) and shipping a fixed
+    # password would ship a known credential, so
+    # this entrypoint wrapper replaces the image
+    # entrypoint: on first start it generates a
+    # random password, saves it as .password in the
+    # config folder (mode 600); on later starts the
+    # file is reused as-is. Authenticate to the rc
+    # API as user "admin" with that password. Keep
+    # the file private and backed up: anyone who
+    # can read it controls every configured cloud
+    # remote (rc access is equivalent to shell
+    # access as the rclone user, per upstream).
+    # Then it execs rclone rcd on port 5572. The
+    # API is plain HTTP and handles cloud
+    # credentials, so
+    # use it only on a trusted LAN and never expose
+    # it to the internet (see the .lang, disclosed
+    # in all 26 languages).
+    entrypoint: ["sh", "-c", "mkdir -p /config /data; if [ ! -s /config/.password ]; then head -c 18 /dev/urandom | od -An -tx1 | tr -d ' \\n' > /config/.password && chmod 600 /config/.password; fi; exec rclone rcd --rc-addr :5572 --rc-user admin --rc-pass \"$$(cat /config/.password)\" --config /config/rclone.conf"]
+    healthcheck:
+      # The image ships no healthcheck of its own, so
+      # the compose adds one using rclone itself as
+      # the rc client: rc/noop with the generated
+      # password proves the daemon accepts
+      # authenticated API calls. Proxy variables are
+      # unset first so the probe always goes directly
+      # to loopback. Verified live: exit 0 against
+      # the running server, exit 1 against a wrong
+      # port.
+      test: ["CMD-SHELL", "unset http_proxy https_proxy HTTP_PROXY HTTPS_PROXY; rclone rc --rc-addr 127.0.0.1:5572 --rc-user admin --rc-pass \"$$(cat /config/.password)\" rc/noop >/dev/null 2>&1 || exit 1"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 30s
+
+x-app-meta:
+  web:
+    port: 18191
+    protocol: http
