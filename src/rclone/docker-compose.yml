@@ -24,20 +24,26 @@ services:
     image: rclone/rclone:1.76.0
     container_name: __APP_ID__
     restart: unless-stopped
+    # V1 fix 2026-12-14: the image declares no User.
+    # Runs as 1000:1000; the TOS installer chowns the
+    # data folders to this user. Boot check must confirm
+    # the image default user (registry lookup was
+    # blocked by the egress proxy at conversion time).
+    user: "1000:1000"
+    # The TOS data folder holds config/ (rclone.conf
+    # with the remote definitions and their cloud
+    # credentials, the generated .password file and
+    # the Web GUI asset cache) and data/ (a local
+    # folder exposed inside the container as /data,
+    # usable as a local remote). An empty folder is
+    # safe: the entrypoint wrapper below creates
+    # both subfolders and the password on first
+    # start, and rclone creates rclone.conf when the
+    # first remote is configured (verified live).
+    # Back the config folder up with the rest of
+    # the NAS data and keep it private: it holds
+    # cloud credentials.
     volumes:
-      # The TOS data folder holds config/ (rclone.conf
-      # with the remote definitions and their cloud
-      # credentials, the generated .password file and
-      # the Web GUI asset cache) and data/ (a local
-      # folder exposed inside the container as /data,
-      # usable as a local remote). An empty folder is
-      # safe: the entrypoint wrapper below creates
-      # both subfolders and the password on first
-      # start, and rclone creates rclone.conf when the
-      # first remote is configured (verified live).
-      # Back the config folder up with the rest of
-      # the NAS data and keep it private: it holds
-      # cloud credentials.
       - /Volume1/DockerAppData/__APP_ID__/data/config:/config
       - /Volume1/DockerAppData/__APP_ID__/data/data:/data
     # Remote-control API port only (5572
